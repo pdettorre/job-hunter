@@ -1,0 +1,20 @@
+# job-hunter is a public repository. These skills save analysed postings,
+# offers, negotiations and interview stories inside their own folders, so only
+# the templates and upstream examples are tracked.
+*/jd-bank/*
+*/offer-bank/*
+*/deal-bank/*
+*/story-bank/*
+!*/*-bank/_*template.md
+!offer-compare-skill/offer-bank/anthropic-vs-linear-staff-pd-202607.md
+!offer-compare-skill/offer-bank/microsoft-stay-vs-linear-staff-pd-202607.md
+!offer-compare-skill/offer-bank/msft-vs-linear-vs-anthropic-pd-202607.md
+!bq-skill/story-bank/convince-team-rewrite.md
+
+# Generated resumes and reports
+*-resume-*.html
+offer-strategy-*.html
+offer-compare-*.html
+salary-negotiation-*.html
+*.pdf
+!*/examples/*-template.html
