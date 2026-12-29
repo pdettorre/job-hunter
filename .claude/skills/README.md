@@ -1,7 +1,6 @@
 # Project skills
 
 Skills in this folder are available only when Claude works in this repository.
-None have been added yet.
 
 Give each skill its own folder with a `SKILL.md` file:
 
